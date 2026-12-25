@@ -1,7 +1,7 @@
 <!-- Generated from PLAYBOOK.md by split_playbook. Do not edit by hand. -->
 # Playbook part 2 of 4 (Sections 3–4): Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
 
-This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md)
+This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md)
 
 ## 3. STYLE AND LOOK SETTINGS (one row per style; use it for every image and every shot of that style)
 
@@ -95,6 +95,8 @@ Never used anywhere in this workflow: **Text to Speech**, **Voice Changer**, **S
 
 ## 4. YOUR PHOTO → CHARACTER IN YOUR STYLE (before the shots)
 
+**Existing artwork exception.** For matching original 3D artwork such as STAR.png, skip 4a and 4b. Use the original in Images as the anchor for every scene, then check likeness.
+
 **Once per style, before any shot.** Do this whole section once for each style you build, and finish every style's anchors before generating the first shot of variation A. One style (the default): one anchor per character, used by A and B. "Both styles": two anchors per character, one in the primary style (used by A and B) and one Realistic (used by C and D). For the Realistic anchor, skip Stylize Character: the reference is `STAR - photo` itself (route C below). Anchors are always made with **Vertical 9:16**; the same anchor serves the 9:16 and the 16:9 variation of its style. Record in the ledger (Section 2d) which My AI Images tile is which character's anchor in which style.
 
 Route order: **A. Stylize Character** (4a, primary, for styles with a preset in the Section 3 table) → **B. Smart Edit** (4e; the FIRST route for 2D cartoon and any other look) → **C. raw photo in Reference Photo** (4e; the FIRST and normal route for **Realistic**) → **D. Bible-only** (4e, last resort).
@@ -171,4 +173,4 @@ Smart Edit restyle prompt:
 Turn this person into a [STYLE NOUN] character, instantly recognisable as them: same face shape, hairline, hair colour and style, brows, eye shape and colour, nose, smile and skin tone, any glasses or facial hair kept. Gentle, flattering stylisation, adult proportions. [The craft details from your STYLE TAG, after its colon.] Chest-up, facing the camera, lips closed, plain softly lit warm-grey background. No text.
 ```
 
-END OF PART 2 OF 4. Next: https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md
+END OF PART 2 OF 4. Next: https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md
