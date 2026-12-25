@@ -1,7 +1,7 @@
 <!-- Generated from PLAYBOOK.md by split_playbook. Do not edit by hand. -->
 # Playbook part 4 of 4 (Sections 7–9): Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
 
-This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md)
+This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md)
 
 ## 7. ASSEMBLE, CUT THE DEAD AIR, EXPORT (one project per variation)
 
@@ -151,12 +151,12 @@ VideoExpress hosts files for up to 50 days. Report only what you actually saw on
 | Clips of two variations mixed on the timeline | Right-click each clip whose title code is not this project's variation → **Delete**, then **Auto Align Clips**. If the whole project is mixed, click **New**, set the canvas format and rebuild from 7a with only this variation's clips. |
 | Project canvas in the wrong format | Click this variation's canvas button above the preview (**Vertical 9:16** or **Landscape 16:9**) before exporting, then play it once to check nothing is cut off. |
 | A variation fails (many shots fail, its project won't save or its export fails) | It never blocks the others. Finish, export and deliver every other variation, and say in one line of the delivery which variation failed and why. |
-| "Browser-control session exited unexpectedly" | Start a NEW browser session (don't use a terminal or local process), open https://app.videoexpress.ai/, and resume at the next unfinished step. Finished clips are safe in My AI Videos. If it happens twice in ChatGPT, show the Full access NOTE from Section 1 and wait for "done". |
-| "Process launcher failed" / "process security error" / "file read is failing" | In ChatGPT this almost always means **Full access** isn't selected for this chat. Show the user the Full access NOTE from Section 1, wait for "done", then start a new browser session and continue. Never try to fix it with code or a terminal. |
+| Browser unavailable | Retry the connection once and report any remaining blocker. |
+| Browser unavailable | Retry the connection once and report any remaining blocker. |
 | Browser tab crashed or handle went stale | Open https://app.videoexpress.ai/ again (or switch to the existing tab). Finished clips are safe in My AI Videos, so resume at the next unfinished step. |
-| Your browser tool will not start at all | Retry it once. In ChatGPT, show the Full access NOTE from Section 1 and wait for "done". If your environment offers a different browser tool (built-in browser, cloud browser, connected Chrome), use that. Do not try to fix it with code or a terminal. If no browser tool works even with Full access on, reply with one line: "My browser tool didn't start, which is an issue with this chat's environment, not VideoExpress. Restart the app and start a new chat with Full access on and a browser it can operate, and I'll go straight to production." Before stopping, give the user the script and all prompts so nothing is lost. |
+| Browser unavailable | Retry the connection once and report any remaining blocker. |
 | You feel the urge to audit, verify a model name, estimate cost or ask for creative approval | Don't. Go to the next production step. (Confirmations your platform or VideoExpress requires are different: follow the confirmation row above.) |
 
-Your goal is every requested variation (9:16 and 16:9 by default, in one or both styles) finished, saved as its own project and exported, fast-paced with no dead air. Plans, audits and reports are not the goal.
+Your goal is every requested variation (16:9 only by default, in one or both styles) finished, saved as its own project and exported, fast-paced with no dead air. Plans, audits and reports are not the goal.
 
 END OF PLAYBOOK — Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios — v1.1.0 — Sections 0–9 complete.
