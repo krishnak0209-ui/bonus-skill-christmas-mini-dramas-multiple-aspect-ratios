@@ -1,7 +1,7 @@
 <!-- Generated from PLAYBOOK.md by split_playbook. Do not edit by hand. -->
 # Playbook part 3 of 4 (Sections 5–6): Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
 
-This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md)
+This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md)
 
 ## 5. GENERATE EVERY SHOT OF EVERY VARIATION (A-S01 → A-S[N], then B, then C, then D)
 
@@ -113,4 +113,4 @@ Shot **S01 — HOOK** of "The Wrong Gift" (45 s, 15 shots). Dialogue shot, 5 s, 
 
 Each video prompt is about 175 words, near the 180 maximum because the hook carries a long action; a normal dialogue shot lands nearer 150. With "both styles", C-S01 and D-S01 are the same as A-S01 and B-S01 with the Realistic STYLE TAG, STYLE TAG SHORT and AVOID LINE, the Bible line without "round shape language", `Natural lip movement in sync with the words` as the MOUTH CLAUSE, the Realistic VOICE closing clause, and the JESS Realistic anchor in **Reference Photo**.
 
-END OF PART 3 OF 4. Next: https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md
+END OF PART 3 OF 4. Next: https://raw.githubusercontent.com/krishnak0209-ui/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md
