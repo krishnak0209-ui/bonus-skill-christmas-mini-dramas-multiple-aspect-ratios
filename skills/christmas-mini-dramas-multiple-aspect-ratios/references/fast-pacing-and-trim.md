@@ -52,7 +52,7 @@ Play or scrub every spoken clip first. In the live test (2026-12-18) the video m
 ```
 The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.
 ```
-Use the new clip if it is clean. If it shows text again, keep the cleaner of the two and note it in the ledger and the delivery.
+Use the new clip if it is clean. If text persists, reject both takes and report the affected shot before assembly.
 
 ### Set the scale
 Each **Zoom in** doubles the scale (seen live: about 20 px per second at the default zoom, about 80 px/s after two zoom-ins, about 160 px/s after three). Never use a fixed figure. Zoom in two or three times, then **measure pixels per second (PX)**: the width in pixels of a clip whose length you know (4 s or 5 s, its generation setting, before any trim) divided by that length. Example: a 5 s clip that is 807 px wide gives PX ≈ 161. Re-measure after any zoom change. Every trim in pixels below is seconds × PX.
