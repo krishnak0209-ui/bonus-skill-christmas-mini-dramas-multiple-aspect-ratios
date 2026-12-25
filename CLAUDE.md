@@ -1,6 +1,10 @@
 # CLAUDE.md
 
-This repository is **Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios**, a prompt package for making fast-paced mini dramas from the user's photo in VideoExpress (3D cartoon and Christmas by default; other styles such as Realistic, Anime, Comic book, Watercolor, 2D cartoon or any look on request). One story is produced as several finished videos ("variations"): a vertical 9:16 and a landscape 16:9 by default, and with "both styles" each requested ratio in two styles: the primary style is the user's named non-Realistic style (3D cartoon if none was named or if they named Realistic) and the second style is always Realistic. Each variation has its own shots, its own saved project and its own export. It contains no code to run.
+Make one 45-second Christmas mini drama by default. Use variation B only, 3D cartoon, Landscape 16:9, 1920×1080, High quality FullHD MP4. Keep public sharing off. User choices override creative defaults. Generate vertical output only when requested. With no story or “surprise me”, invent an original hook, a twist and a satisfying ending without asking for a script.
+
+Use the specified reference in VideoExpress → My Media → Images. Accept STAR.png (displayed as STAR) or STAR - photo. Ask for an upload if missing or clarify an ambiguous match. For approved original 3D artwork in the target style, skip restyling and anchor generation. Use the original artwork directly as the anchor in Reference Photo with Use Consistent Character and Image Type 3D. Check each preview for likeness and accidental duplicates. Real portraits must depict the user or a consenting adult. No photos of minors, celebrities or public figures.
+
+Generate and assemble the scenes in story order without gaps. Save the editable project and export automatically. Check My Videos for the finished MP4, verify playback, dimensions and runtime, and give the user the download link. Never publish personal media to GitHub.
 
 - Follow `PLAYBOOK.md` exactly, starting at Section 1 (Intake). Its last line is the END OF PLAYBOOK marker; if you can't see it, read the four part files in `playbook/` instead.
 - You may read the Markdown instructions, examples and production checkpoints in this repository or supplied by the user. Do not read unrelated personal files.
