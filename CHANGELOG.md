@@ -1,5 +1,24 @@
 # Changelog
 
+## Unreleased (2026-12-25) — Landscape 3D workflow
+
+### Production defaults
+
+- Generate one 45-second Christmas mini drama in 3D cartoon style. The default is variation B, a 16:9 landscape MP4 at 1920×1080 using the High quality setting. Vertical video, both ratios and additional styles remain available on request.
+- When the story is omitted or the user says “surprise me”, create an original story with a hook, a twist and a satisfying ending. Start when the character reference is clear.
+- Accept `STAR.png` (shown as `STAR`) alongside `STAR - photo` in VideoExpress. Use approved original 3D artwork directly as the character reference when it already matches the requested style. Skip restyling and anchor generation, then check previews for likeness and duplicate characters.
+- Assemble scenes in order without gaps, save the editable project and export automatically. Verify playback, dimensions and runtime in My Videos before sharing the download link. Keep public sharing off and personal media out of GitHub.
+
+### Manual captions
+
+- Keep dialogue and sound. Leave Automatic Captions and subtitle settings off. Export without embedded captions, subtitle tracks or separate subtitle files so captions can be added manually.
+- Check every clip and the finished video for burned-in captions. Retry a captioned shot once. If captions persist, reject both takes, pause delivery and identify the affected scene. Removed the fallback that accepted the cleaner of two captioned takes.
+
+### Setup and instructions
+
+- Simplified browser setup and replaced the mandatory Full access prompt with troubleshooting for actual connection problems. Users handle sign-in, legal agreements and credit purchases.
+- Updated the README, producer and compact prompts, Codex and Claude instructions, installable skill, editing guide and four-part playbook. The workflow now loads the personalized playbook and fallback files from this fork.
+
 ## 1.1.0 (2026-12-18): ChatGPT compatibility
 
 A review of the package against today's ChatGPT, applied. The Full access note and its process-error recovery steps are unchanged.
